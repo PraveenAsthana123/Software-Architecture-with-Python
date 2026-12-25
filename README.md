@@ -1,43 +1,69 @@
-# Software Architecture with Python
-This is the code repository for [Software Architecture with Python](https://www.packtpub.com/application-development/software-architecture-python?utm_source=github&utm_medium=repository&utm_campaign=9781786468529), published by [Packt](https://www.packtpub.com/?utm_source=github). It contains all the supporting project files necessary to work through the book from start to finish.
-## About the Book
-This book starts off by explaining how Python fits into an application architecture. As you move along, you will understand the architecturally significant demands and how to determine them. Later, you’ll get a complete understanding of the different architectural quality requirements that help an architect to build a product that satisfies business needs, such as maintainability/reusability, testability, scalability, performance, usability, and security.
+# Software-Architecture-with-Python
+
+> Purpose: NOT DOCUMENTED in package.json. Add a one-line description.
+
+> Generated from the repository code on 2026-12-24. Facts only; items marked NOT DOCUMENTED / NOT RUN were not found or not executed.
+
+## At a glance
+
+| Item | Status |
+|---|---|
+| Pages found | 0 |
+| API routes found | 0 |
+| Database | none detected |
+| Local AI (Ollama) referenced in code | no |
+| Tests present | NO TESTS FOUND |
+| CI workflow | no |
+| Dockerfile | no |
+| Lockfile | NO LOCKFILE |
+| Install + build (this audit) | NOT RUN (no package.json) |
+| Tailwind in dependencies | no |
+
+## Technology stack
 
 
-## Instructions and Navigation
-All of the code is organized into folders. Each folder starts with a number followed by the application name. For example, Chapter02.
+Full table with runtime, CI and schema: [docs/TECH_STACK.md](docs/TECH_STACK.md).
 
+## Architecture
 
+Context and container views: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Role views (solution, enterprise, security, GRC, strategy): [docs/architecture/](docs/architecture/).
 
-The code will look like the following:
+### Request flow
+
+```mermaid
+flowchart LR
+  B[Browser] --> P[Next.js page] --> R[API route]
 ```
-class PrototypeFactory(Borg):
-    """ A Prototype factory/registry class """
-    
-    def __init__(self):
-        """ Initializer """
 
-        self._registry = {}
+More: [docs/FLOWCHARTS.md](docs/FLOWCHARTS.md) and [docs/SEQUENCE_DIAGRAMS.md](docs/SEQUENCE_DIAGRAMS.md).
 
-    def register(self, instance):
-        """ Register a given instance """
+## Run it
 
-        self._registry[instance.__class__] = instance
-
-    def clone(self, klass):
-        """ Return clone given class """
-
-        instance = self._registry.get(klass)
-        if instance == None:
-            print('Error:',klass,'not registered')
-        else:
-            return instance.clone()
-
+```bash
+npm install
 ```
 
-To follow the instructions given in this book, you need to have Python 3 installed on your system. The other prerequisites are mentioned at the respective instances.
+Default URL: NOT DOCUMENTED (no -p in scripts)
 
-## Related Products
-* [Data Mining with Python: Implementing Classification and Regression](https://www.packtpub.com/big-data-and-business-intelligence/data-mining-python-implementing-classification-and-regression?utm_source=github&utm_medium=repository&utm_campaign=9781785885716)
+## Configuration
 
-* [Python Text Processing with NLTK 2.0 Cookbook: LITE](https://www.packtpub.com/application-development/python-text-processing-nltk-20-cookbook-lite?utm_source=github&utm_medium=repository&utm_campaign=9781849516389)
+No environment variables found in code.
+
+
+## Pages
+
+
+## API routes
+
+None found.
+
+## Known gaps
+
+- No tests found.
+- No lockfile: builds are not reproducible.
+- No CI workflow.
+- Security review, load test and accessibility audit: NOT RUN.
+
+## License
+
+Private repository. No licence granted.
